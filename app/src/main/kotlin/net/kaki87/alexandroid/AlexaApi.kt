@@ -202,6 +202,7 @@ class AlexaApi(private val store: Store) {
                     deviceType = it.optString("deviceType"),
                     triggerMillis = it.optLong("alarmTime", it.optLong("triggerTime", 0)),
                     remainingMillis = it.optLong("remainingTime", 0),
+                    durationMillis = it.optLong("originalDurationInMillis", 0),
                     clock = it.optString("originalTime").take(5),
                     recurring = it.optString("recurringPattern").takeIf { p -> p.isNotEmpty() && p != "null" },
                     raw = it,

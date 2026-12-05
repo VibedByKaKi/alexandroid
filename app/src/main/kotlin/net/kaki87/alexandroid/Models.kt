@@ -20,6 +20,7 @@ data class Notification(
     val deviceType: String,
     val triggerMillis: Long,
     val remainingMillis: Long,
+    val durationMillis: Long,
     val recurring: String?,
     val clock: String,
     val raw: org.json.JSONObject,

@@ -346,7 +346,7 @@ class MainActivity : Activity() {
                     buttons.addView(icon(if (paused) R.drawable.ic_play else R.drawable.ic_pause, pal.accent, if (paused) "Resume" else "Pause") {
                         run({ api.setStatus(n, if (paused) "ON" else "PAUSED") }) { reload() }
                     }.also { it.layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginEnd = dp(3) } })
-                    val r = row("", listOf(n.label.ifBlank { "Timer" }, where, if (paused) "paused" else "").filter { it.isNotBlank() }.joinToString(" · "), buttons, R.drawable.ic_type_timer)
+                    val r = row("", listOf(n.label.ifBlank { "Timer" }, n.durationMillis.takeIf { it > 0 }?.let { clock(it) }, where, if (paused) "paused" else "").filter { it.isNotBlank() }.joinToString(" · "), buttons, R.drawable.ic_type_timer)
                     val col = (r as ViewGroup).getChildAt(1) as ViewGroup
                     col.removeViewAt(0); col.addView(title, 0)
                     box.addView(r)

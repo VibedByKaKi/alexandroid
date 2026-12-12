@@ -1,3 +1,9 @@
+[![](https://shields.kaki87.net/badge/github.com-main-blue?style=flat&logo=github)](https://github.com/VibedByKaKi/alexandroid)
+[![](https://shields.kaki87.net/github/stars/VibedByKaKi/alexandroid)](https://github.com/VibedByKaKi/alexandroid)
+
+[![](https://shields.kaki87.net/badge/git.kaki87.net-mirror-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/alexandroid)
+[![](https://shields.kaki87.net/gitea/stars/VibedByKaKi/alexandroid?gitea_url=https%3A%2F%2Fgit.kaki87.net&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/alexandroid)
+
 # VibedByKaKi/alexandroid
 
 Lightweight native Android client for Alexa, written in Kotlin with no AndroidX or Compose dependency. It controls smart home devices, Echo volume, alarms and timers, and shows voice history.
